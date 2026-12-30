@@ -88,15 +88,15 @@ public sealed class OfflineRaidSettingsMenuPatch_Override : ModulePatch
         labelList.Clear();
         labelList.Add(new()
         {
-            Label = "Together",
+            Label = "相同",
             Enabled = true
         });
         labelList.Add(new()
         {
-            Label = "Random",
+            Label = "随机",
             Enabled = true
         });
-        __instance._playersSpawnPlaceDropdown.SetTextInternal("Together");
+        __instance._playersSpawnPlaceDropdown.SetTextInternal("相同");
 
         _instance = __instance;
 
@@ -136,7 +136,7 @@ public sealed class OfflineRaidSettingsMenuPatch_Override : ModulePatch
                 var customTmp = weatherToggle.GetComponentInChildren<CustomTextMeshProUGUI>();
                 if (customTmp != null)
                 {
-                    customTmp.SetText("Use custom weather");
+                    customTmp.SetText("使用自定义天气");
                 }
             }
         }

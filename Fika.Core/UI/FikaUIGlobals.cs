@@ -129,9 +129,9 @@ public static class FikaUIGlobals
 
         var text = buttonType switch
         {
-            ErrorScreen.EButtonType.OkButton => "I UNDERSTAND",
-            ErrorScreen.EButtonType.CancelButton => "CANCEL",
-            ErrorScreen.EButtonType.QuitButton => "I DECLINE",
+            ErrorScreen.EButtonType.OkButton => "确定",
+            ErrorScreen.EButtonType.CancelButton => "取消",
+            ErrorScreen.EButtonType.QuitButton => "拒绝",
             _ => throw new ArgumentOutOfRangeException()
         };
         errorScreen._exitButton.SetHeaderText(text, errorScreen._exitButton.HeaderSize);
