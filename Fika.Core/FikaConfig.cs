@@ -587,7 +587,7 @@ public sealed class FikaConfig(ConfigFile config)
         var coopPingingHeader = CleanConfigString(LocaleUtils.BEPINEX_H_COOP_PINGING.Localized());
         const string coopDefaultPingingHeader = "Coop | Pinging";
 
-        UsePingSystem = SetupSetting(coopDefaultPingingHeader, "Ping System", true,
+        UsePingSystem = SetupSetting(coopDefaultPingingHeader, "Ping System", false,
             new ConfigDescription(LocaleUtils.BEPINEX_PING_SYSTEM_D.Localized(), tags: new ConfigurationManagerAttributes
             {
                 Category = coopPingingHeader,
