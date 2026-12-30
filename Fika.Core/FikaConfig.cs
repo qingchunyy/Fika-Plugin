@@ -198,7 +198,7 @@ public sealed class FikaConfig(ConfigFile config)
         var advancedHeader = LocaleUtils.BEPINEX_H_ADVANCED.Localized();
         const string advancedDefaultHeader = "Advanced";
 
-        OfficialVersion = SetupSetting(advancedDefaultHeader, "Show Official Version", false,
+        OfficialVersion = SetupSetting(advancedDefaultHeader, "Show Official Version", true,
                 new ConfigDescription(LocaleUtils.BEPINEX_OFFICIAL_VERSION_D.Localized(), tags: new ConfigurationManagerAttributes
                 {
                     IsAdvanced = true,
